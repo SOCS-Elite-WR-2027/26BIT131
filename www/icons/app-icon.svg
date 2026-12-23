@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="SilverSafe App Icon">
+  <defs>
+    <linearGradient id="iconBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="45%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#5B21B6" />
+    </linearGradient>
+    <linearGradient id="iconShieldGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="52%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+
+  <rect x="24" y="24" width="976" height="976" rx="200" fill="url(#iconBgGrad)" />
+
+  <g stroke="#93C5FD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.75">
+    <path d="M210 350 H148 L110 312" />
+    <path d="M200 500 H112" />
+    <path d="M814 350 H876 L914 312" />
+    <path d="M824 500 H912" />
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="110" cy="312" r="10" />
+    <circle cx="112" cy="500" r="10" />
+    <circle cx="914" cy="312" r="10" />
+    <circle cx="912" cy="500" r="10" />
+  </g>
+
+  <path d="M512 132 L816 242 V466 C816 658 688 806 512 874 C336 806 208 658 208 466 V242 Z"
+        fill="url(#iconShieldGrad)" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round" />
+
+  <g transform="translate(512, 280)">
+    <path d="M-28 0 V-22 C-28 -38 -15 -50 0 -50 C15 -50 28 -38 28 -22 V0"
+          fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" />
+    <rect x="-42" y="-2" width="84" height="62" rx="14" fill="#FFFFFF" />
+    <circle cx="0" cy="24" r="9" fill="#4F46E5" />
+    <rect x="-4.5" y="28" width="9" height="17" rx="3" fill="#4F46E5" />
+  </g>
+
+  <g stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="512" y1="380" x2="512" y2="718" stroke-width="18" />
+    <line x1="428" y1="718" x2="596" y2="718" stroke-width="18" />
+    <circle cx="512" cy="396" r="16" fill="#FFFFFF" stroke="none" />
+    <path d="M332 432 Q512 406 692 432" stroke-width="15" />
+
+    <line x1="340" y1="432" x2="294" y2="558" stroke-width="8" />
+    <line x1="340" y1="432" x2="386" y2="558" stroke-width="8" />
+    <path d="M282 560 C282 602 398 602 398 560 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4" />
+
+    <line x1="684" y1="432" x2="638" y2="558" stroke-width="8" />
+    <line x1="684" y1="432" x2="730" y2="558" stroke-width="8" />
+    <path d="M626 560 C626 602 742 602 742 560 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4" />
+  </g>
+</svg>

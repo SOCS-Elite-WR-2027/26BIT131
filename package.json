@@ -1,0 +1,18 @@
+{
+  "name": "silversafe-legal-awareness",
+  "version": "1.0.0",
+  "description": "SilverSafe - Legal Awareness Android mobile application built with Capacitor, HTML/CSS/JS, and native Java.",
+  "private": true,
+  "scripts": {
+    "test": "node tests/app.test.js",
+    "cap:sync": "npx cap sync android",
+    "android:debug": "cd android && gradlew.bat assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

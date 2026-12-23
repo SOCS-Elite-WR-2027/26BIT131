@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="SilverSafe Logo — Knowledge. Safety. Rights.">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="45%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#5B21B6" />
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="52%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="shieldInnerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.06" />
+    </linearGradient>
+    <radialGradient id="auraGrad" cx="50%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.38" />
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0" />
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#090D1A" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  <rect x="24" y="24" width="976" height="976" rx="180" fill="url(#bgGrad)" stroke="#93C5FD" stroke-opacity="0.28" stroke-width="6" />
+  <circle cx="512" cy="400" r="340" fill="url(#auraGrad)" />
+  <circle cx="512" cy="400" r="312" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2" stroke-dasharray="10 12" />
+
+  <g stroke="#93C5FD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.72">
+    <path d="M236 300 H188 L156 268 H120" />
+    <path d="M226 376 H158 L132 402" />
+    <path d="M244 452 H178 L154 476 H128" />
+    <path d="M788 300 H836 L868 268 H904" />
+    <path d="M798 376 H866 L892 402" />
+    <path d="M780 452 H846 L870 476 H896" />
+  </g>
+  <g fill="#FFFFFF" opacity="0.9">
+    <circle cx="120" cy="268" r="8" />
+    <circle cx="132" cy="402" r="8" />
+    <circle cx="128" cy="476" r="8" />
+    <circle cx="904" cy="268" r="8" />
+    <circle cx="892" cy="402" r="8" />
+    <circle cx="896" cy="476" r="8" />
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M512 118 L752 204 V378 C752 528 650 644 512 698 C374 644 272 528 272 378 V204 Z"
+          fill="url(#shieldGrad)" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round" />
+    <path d="M512 146 L724 222 V376 C724 508 634 612 512 662 C390 612 300 508 300 376 V222 Z"
+          fill="url(#shieldInnerGrad)" stroke="#E0E7FF" stroke-opacity="0.45" stroke-width="3" />
+  </g>
+
+  <g stroke="#C4B5FD" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.78">
+    <path d="M340 278 H382 L404 300" />
+    <path d="M684 278 H642 L620 300" />
+    <path d="M400 554 L434 520" />
+    <path d="M624 554 L590 520" />
+  </g>
+  <g fill="#FFFFFF" opacity="0.9">
+    <circle cx="340" cy="278" r="6" />
+    <circle cx="684" cy="278" r="6" />
+    <circle cx="400" cy="554" r="6" />
+    <circle cx="624" cy="554" r="6" />
+  </g>
+
+  <g transform="translate(512, 224)">
+    <path d="M-24 0 V-18 C-24 -32 -13 -42 0 -42 C13 -42 24 -32 24 -18 V0"
+          fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" />
+    <rect x="-36" y="-2" width="72" height="54" rx="12" fill="#FFFFFF" />
+    <circle cx="0" cy="20" r="8" fill="#4F46E5" />
+    <rect x="-4" y="24" width="8" height="15" rx="3" fill="#4F46E5" />
+  </g>
+
+  <g stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="512" y1="304" x2="512" y2="578" stroke-width="14" />
+    <path d="M442 578 H582" stroke-width="14" />
+    <path d="M466 560 H558" stroke-width="10" opacity="0.9" />
+    <circle cx="512" cy="316" r="14" fill="#FFFFFF" stroke="none" />
+    <path d="M366 346 Q512 324 658 346" stroke-width="12" />
+
+    <line x1="372" y1="346" x2="332" y2="450" stroke-width="6" />
+    <line x1="372" y1="346" x2="412" y2="450" stroke-width="6" />
+    <path d="M322 452 C322 486 422 486 422 452 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4" />
+
+    <line x1="652" y1="346" x2="612" y2="450" stroke-width="6" />
+    <line x1="652" y1="346" x2="692" y2="450" stroke-width="6" />
+    <path d="M602 452 C602 486 702 486 702 452 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4" />
+  </g>
+
+  <text x="512" y="814" text-anchor="middle" fill="#FFFFFF"
+        font-family="Segoe UI, Inter, Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="2">SilverSafe</text>
+  <line x1="252" y1="846" x2="772" y2="846" stroke="#A78BFA" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round" />
+  <text x="512" y="908" text-anchor="middle" fill="#E0E7FF"
+        font-family="Segoe UI, Inter, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="3.5">Knowledge. Safety. Rights.</text>
+</svg>

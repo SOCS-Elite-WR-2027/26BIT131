@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Digital circuit lines -->
+    <path
+        android:strokeColor="#93C5FD"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M28,42 H20 L16,38 M80,42 H88 L92,38 M26,56 H17 M82,56 H91" />
+    <!-- Shield body with blue-to-purple gradient -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M54,20 L79,29 V49 C79,66 68,80 54,86 C40,80 29,66 29,49 V29 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="32"
+                android:startY="20"
+                android:endX="76"
+                android:endY="86"
+                android:type="linear">
+                <item android:color="#2563EB" android:offset="0.0" />
+                <item android:color="#4F46E5" android:offset="0.5" />
+                <item android:color="#7C3AED" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Digital padlock shackle + body -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M51,33 V30 C51,28 52.3,27 54,27 C55.7,27 57,28 57,30 V33" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49,33 H59 A1.5,1.5 0 0 1 60.5,34.5 V40.5 A1.5,1.5 0 0 1 59,42 H49 A1.5,1.5 0 0 1 47.5,40.5 V34.5 A1.5,1.5 0 0 1 49,33 Z" />
+    <!-- Justice scale pillar & beam -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,46 V73 M46,73 H62 M39,50 Q54,47 69,50" />
+    <!-- Scale cords & pans -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M40,50 L36,61 M40,50 L44,61 M68,50 L64,61 M68,50 L72,61" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34.5,61 C34.5,65.5 45.5,65.5 45.5,61 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62.5,61 C62.5,65.5 73.5,65.5 73.5,61 Z" />
+</vector>

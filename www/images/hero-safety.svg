@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" role="img" aria-label="SilverSafe — Knowledge. Safety. Rights.">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="45%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+    <linearGradient id="heroShield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <rect width="680" height="220" rx="24" fill="url(#heroBg)" />
+  <circle cx="595" cy="40" r="110" fill="#60A5FA" fill-opacity="0.14" />
+  <circle cx="620" cy="185" r="95" fill="#A855F7" fill-opacity="0.18" />
+
+  <!-- Circuit Accents -->
+  <g stroke="#93C5FD" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.55">
+    <path d="M16 74 H40 L54 60" />
+    <path d="M16 144 H44 L58 158" />
+    <circle cx="54" cy="60" r="3.5" fill="#FFFFFF" stroke="none" />
+    <circle cx="58" cy="158" r="3.5" fill="#FFFFFF" stroke="none" />
+  </g>
+
+  <!-- Emblem -->
+  <g transform="translate(36, 42)">
+    <path d="M58 6 L108 24 V64 C108 96 86 122 58 134 C30 122 8 96 8 64 V24 Z" fill="url(#heroShield)" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <!-- Lock -->
+    <path d="M50 38 V32 C50 27 53.5 24 58 24 C62.5 24 66 27 66 32 V38" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+    <rect x="45" y="37" width="26" height="20" rx="5" fill="#FFFFFF" />
+    <circle cx="58" cy="45" r="2.8" fill="#4F46E5" />
+    <rect x="56.5" y="47" width="3" height="5" rx="1" fill="#4F46E5" />
+    <!-- Scales -->
+    <line x1="58" y1="65" x2="58" y2="108" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" />
+    <line x1="42" y1="108" x2="74" y2="108" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M30 74 Q58 68 86 74" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="32" y1="74" x2="24" y2="92" stroke="#FFFFFF" stroke-width="2" />
+    <line x1="32" y1="74" x2="40" y2="92" stroke="#FFFFFF" stroke-width="2" />
+    <path d="M22 92 C22 100 42 100 42 92 Z" fill="#FFFFFF" />
+    <line x1="84" y1="74" x2="76" y2="92" stroke="#FFFFFF" stroke-width="2" />
+    <line x1="84" y1="74" x2="92" y2="92" stroke="#FFFFFF" stroke-width="2" />
+    <path d="M74 92 C74 100 94 100 94 92 Z" fill="#FFFFFF" />
+  </g>
+
+  <text x="164" y="76" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800">Knowledge. Safety. Rights.</text>
+  <text x="164" y="112" fill="#E0E7FF" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="500">Plain-language legal guides, scam checks,</text>
+  <text x="164" y="138" fill="#E0E7FF" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="500">and one-tap helplines built for seniors.</text>
+
+  <rect x="164" y="158" width="152" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.16" stroke="#C4B5FD" stroke-opacity="0.5" />
+  <text x="240" y="179" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">100% Offline Ready</text>
+
+  <rect x="328" y="158" width="172" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.16" stroke="#93C5FD" stroke-opacity="0.5" />
+  <text x="414" y="179" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">Senior-Friendly UI</text>
+</svg>

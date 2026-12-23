@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-scale="large">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>SilverSafe – Knowledge. Safety. Rights.</title>
+  <link rel="icon" type="image/svg+xml" href="icons/app-icon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- First-Launch Welcome Screen -->
+  <section id="welcome-screen" class="welcome-screen" aria-label="Welcome to SilverSafe" hidden>
+    <div class="welcome-card">
+      <img src="logos/silversafe-logo.png" alt="SilverSafe — Knowledge. Safety. Rights." class="welcome-logo" />
+      <h1 class="welcome-title">Welcome to SilverSafe</h1>
+      <p class="welcome-subtitle">Plain-language legal awareness and digital safety built especially for senior citizens and families.</p>
+
+      <ul class="welcome-points">
+        <li>
+          <span class="wp-icon" data-icon="lock"></span>
+          <span><strong>Digital Safety &amp; Fraud Defense:</strong> Spot fake calls, OTP scams, and unsafe links early.</span>
+        </li>
+        <li>
+          <span class="wp-icon" data-icon="scales"></span>
+          <span><strong>Rights &amp; Legal Awareness:</strong> Simple steps for maintenance, Wills, banking, and patient rights.</span>
+        </li>
+        <li>
+          <span class="wp-icon" data-icon="quiz"></span>
+          <span><strong>Interactive Quiz &amp; Helplines:</strong> Practice safe choices and dial toll-free help in one tap.</span>
+        </li>
+      </ul>
+
+      <div class="welcome-actions">
+        <button type="button" id="btn-enter-dashboard" class="btn btn-primary btn-full">
+          <span>Enter SilverSafe Dashboard →</span>
+        </button>
+        <button type="button" id="btn-welcome-scale" class="btn btn-outline btn-full">
+          <span id="welcome-scale-label">Text Size: Aa Large</span>
+        </button>
+      </div>
+      <div class="welcome-quick-links" aria-label="Quick entry options">
+        <button type="button" id="welcome-quick-safety" class="chip-btn">Open Safety Check</button>
+        <button type="button" id="welcome-quick-help" class="chip-btn">Open Helplines</button>
+        <button type="button" id="welcome-open-account" class="chip-btn">Sign In / Create Account</button>
+      </div>
+      <p class="welcome-note">All guides work without an account. Optional sign-in and your preferences are saved privately on this device.</p>
+    </div>
+  </section>
+
+  <div class="app-shell">
+    <!-- Top Accessible Header -->
+    <header class="app-header">
+      <button type="button" id="brand-home-link" class="brand brand-link" aria-label="Go to SilverSafe home">
+        <img src="icons/app-icon.svg" alt="" aria-hidden="true" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-title">SilverSafe</span>
+          <span class="brand-subtitle">Knowledge. Safety. Rights.</span>
+        </span>
+      </button>
+
+      <div class="a11y-controls" role="group" aria-label="Display Preferences">
+        <button type="button" id="btn-text-scale" class="chip-btn" aria-label="Cycle text size">
+          <span id="text-scale-label">Aa Large</span>
+        </button>
+        <button type="button" id="btn-theme-toggle" class="chip-btn" aria-label="Toggle high contrast dark mode">
+          <span id="theme-label">Dark Mode</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Viewport -->
+    <main class="app-main" id="app-main">
+      <!-- HOME TAB -->
+      <section id="view-home" class="tab-view active" aria-labelledby="nav-home">
+        <img src="images/hero-safety.svg" alt="SilverSafe: Knowledge. Safety. Rights." class="hero-banner-img" />
+
+        <!-- 6-Section Main Dashboard -->
+        <section class="section-block" aria-label="SilverSafe Dashboard">
+          <div class="section-head">
+            <h2>SilverSafe Dashboard</h2>
+            <button type="button" id="btn-show-welcome" class="link-btn">Welcome Guide</button>
+          </div>
+          <div class="dashboard-grid">
+            <button type="button" class="dash-card dash-blue" id="dash-digital-safety">
+              <span class="dash-icon" data-icon="lock"></span>
+              <span class="dash-title">Digital Safety</span>
+              <span class="dash-desc">OTP, screen-sharing &amp; safe phone habits</span>
+              <span class="dash-cta">Explore Guides</span>
+            </button>
+
+            <button type="button" class="dash-card dash-purple" id="dash-legal-awareness">
+              <span class="dash-icon" data-icon="book"></span>
+              <span class="dash-title">Legal Awareness</span>
+              <span class="dash-desc">Wills, property, banking &amp; free legal aid</span>
+              <span class="dash-cta">Open Library</span>
+            </button>
+
+            <button type="button" class="dash-card dash-purple" id="dash-rights-resp">
+              <span class="dash-icon" data-icon="scales"></span>
+              <span class="dash-title">Rights and Responsibilities</span>
+              <span class="dash-desc">Know your legal rights &amp; daily safety duties</span>
+              <span class="dash-cta">Read Both</span>
+            </button>
+
+            <button type="button" class="dash-card dash-red" id="dash-fraud-prevention">
+              <span class="dash-icon" data-icon="alert"></span>
+              <span class="dash-title">Fraud Prevention</span>
+              <span class="dash-desc">5-step scam self-check &amp; 1930 reporting</span>
+              <span class="dash-cta">Check Now</span>
+            </button>
+
+            <button type="button" class="dash-card dash-blue" id="dash-senior-awareness">
+              <span class="dash-icon" data-icon="shield"></span>
+              <span class="dash-title">Senior Citizen Awareness</span>
+              <span class="dash-desc">Maintenance Act, Elder Line &amp; doorstep banking</span>
+              <span class="dash-cta">View Protections</span>
+            </button>
+
+            <button type="button" class="dash-card dash-featured" id="dash-quiz">
+              <span class="dash-icon" data-icon="quiz"></span>
+              <span class="dash-title">Quiz</span>
+              <span class="dash-desc" id="dash-quiz-status">6 quick questions to test your safety skills</span>
+              <span class="dash-cta">Start Quiz</span>
+            </button>
+          </div>
+        </section>
+
+        <div class="sos-banner">
+          <div class="sos-header">
+            <span class="sos-pill">URGENT HELP - 24x7 TOLL-FREE</span>
+            <h2>Suspect a scam or mistreatment?</h2>
+            <p>Speak directly to official Cyber Fraud (<strong>1930</strong>) or Senior Elder Line (<strong>14567</strong>) support.</p>
+          </div>
+          <div class="sos-actions">
+            <button type="button" class="btn btn-danger" data-dial="1930">
+              <span class="btn-icon" data-icon="phone"></span>
+              <span>Call 1930 Fraud</span>
+            </button>
+            <button type="button" class="btn btn-purple" data-dial="14567">
+              <span class="btn-icon" data-icon="shield"></span>
+              <span>Call 14567 Elder Line</span>
+            </button>
+          </div>
+        </div>
+
+        <section class="card spotlight-card" aria-label="Know Your Rights Spotlight">
+          <div class="card-kicker">FEATURED LEGAL RIGHT</div>
+          <h3 id="spotlight-title">Right to Maintenance &amp; Care</h3>
+          <p id="spotlight-summary">Senior citizens have a legal right to food, shelter, and medical care under the Senior Citizens Act, 2007.</p>
+          <div class="card-actions">
+            <button type="button" class="btn btn-primary" id="btn-open-spotlight">
+              <span class="btn-icon" data-icon="book"></span>
+              <span>Read Full Guide</span>
+            </button>
+            <button type="button" class="btn btn-outline" id="btn-speak-spotlight">
+              <span class="btn-icon" data-icon="speaker"></span>
+              <span>Listen Aloud</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="section-block" aria-label="Quick Actions">
+          <div class="section-head">
+            <h2>Quick Safety Tools</h2>
+          </div>
+          <div class="quick-grid">
+            <button type="button" class="quick-tile tone-purple" data-jump="safety" data-safety-tab="scam">
+              <span class="tile-badge" data-icon="alert"></span>
+              <span class="tile-title">Is This a Scam?</span>
+              <span class="tile-sub">5-question check</span>
+            </button>
+            <button type="button" class="quick-tile tone-blue" data-jump="safety" data-safety-tab="docs">
+              <span class="tile-badge" data-icon="checklist"></span>
+              <span class="tile-title">My Documents</span>
+              <span class="tile-sub" id="home-doc-progress">0 of 8 ready</span>
+            </button>
+            <button type="button" class="quick-tile tone-indigo" data-jump="library" data-bookmarks="true">
+              <span class="tile-badge" data-icon="bookmark"></span>
+              <span class="tile-title">Saved Guides</span>
+              <span class="tile-sub" id="home-bookmark-count">2 bookmarked</span>
+            </button>
+            <button type="button" class="quick-tile tone-blue" data-jump="help">
+              <span class="tile-badge" data-icon="users"></span>
+              <span class="tile-title">Trusted Contacts</span>
+              <span class="tile-sub" id="home-contact-count">0 saved</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <div class="section-head">
+            <h2>Browse Legal Topics</h2>
+            <button type="button" class="link-btn" data-jump="library">View All</button>
+          </div>
+          <div id="home-category-grid" class="category-grid"></div>
+        </section>
+
+        <p class="disclaimer-box">
+          <strong>Educational Notice:</strong> SilverSafe provides clear legal awareness and safety checklists. It does not replace a licensed advocate. For free legal aid, call <strong>15100 (NALSA)</strong>.
+        </p>
+      </section>
+
+      <!-- RIGHTS LIBRARY TAB -->
+      <section id="view-library" class="tab-view" aria-labelledby="nav-library">
+        <div class="section-head">
+          <h2>Rights &amp; Laws Library</h2>
+          <button type="button" id="btn-filter-bookmarks" class="chip-btn">Saved Only</button>
+        </div>
+
+        <div class="search-wrap">
+          <label for="library-search" class="sr-only">Search legal topics</label>
+          <span class="search-icon" data-icon="search"></span>
+          <input
+            type="search"
+            id="library-search"
+            class="search-input"
+            placeholder="Search rights, Will, pension, bank, scam..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div id="library-category-chips" class="chips-row" role="tablist" aria-label="Filter by topic"></div>
+        <div id="library-count" class="results-meta">Showing 12 guides</div>
+        <div id="library-list" class="guide-list"></div>
+      </section>
+
+      <!-- SCAM & SAFETY CHECK TAB -->
+      <section id="view-safety" class="tab-view" aria-labelledby="nav-safety">
+        <div class="segmented-control" role="tablist" aria-label="Safety Tools">
+          <button type="button" class="seg-btn active" id="seg-scam" data-safety-panel="scam">Scam Self-Check</button>
+          <button type="button" class="seg-btn" id="seg-docs" data-safety-panel="docs">Document Checklist</button>
+        </div>
+
+        <!-- Scam Check Panel -->
+        <div id="panel-scam" class="safety-panel active">
+          <div class="card info-card">
+            <h2>Check a Suspicious Call or Message</h2>
+            <p>Tap <strong>Yes, happening</strong> if any situation below is happening to you right now.</p>
+          </div>
+
+          <div id="scam-result-banner" class="scam-result neutral" aria-live="polite">
+            <strong id="scam-verdict">No active warning signs selected</strong>
+            <p id="scam-verdict-sub">Tap Yes or No below for instant step-by-step guidance.</p>
+          </div>
+
+          <div id="scam-questions-list" class="stack-list"></div>
+
+          <div class="row-actions">
+            <button type="button" id="btn-reset-scam" class="btn btn-outline">Reset Answers</button>
+            <button type="button" class="btn btn-danger" data-dial="1930">
+              <span class="btn-icon" data-icon="phone"></span>
+              <span>Report Scam (1930)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Document Readiness Panel -->
+        <div id="panel-docs" class="safety-panel">
+          <div class="card">
+            <div class="section-head">
+              <h2>Essential Legal Documents</h2>
+              <span id="docs-progress-badge" class="badge badge-accent">0%</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div id="docs-progress-bar" class="progress-fill" style="width: 0%"></div>
+            </div>
+            <p class="muted-text" id="docs-progress-text">0 of 8 items marked ready</p>
+          </div>
+
+          <div id="docs-checklist" class="stack-list"></div>
+
+          <div class="row-actions">
+            <button type="button" id="btn-share-checklist" class="btn btn-primary">
+              <span class="btn-icon" data-icon="share"></span>
+              <span>Share Progress</span>
+            </button>
+            <button type="button" id="btn-reset-checklist" class="btn btn-outline">Clear Checks</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- HELP & TRUSTED CONTACTS TAB -->
+      <section id="view-help" class="tab-view" aria-labelledby="nav-help">
+        <section class="section-block">
+          <h2>Verified Emergency &amp; Legal Helplines</h2>
+          <p class="muted-text">Tapping Dial opens your phone keypad - you review the number before calling.</p>
+          <div id="helplines-list" class="stack-list"></div>
+        </section>
+
+        <section class="section-block">
+          <h2>My Trusted Family &amp; Legal Contacts</h2>
+          <p class="muted-text">Stored privately offline on this device.</p>
+
+          <form id="contact-form" class="card contact-form" novalidate>
+            <div class="form-grid">
+              <label class="field">
+                <span>Full Name</span>
+                <input type="text" id="contact-name" maxlength="80" autocomplete="name" placeholder="e.g., Ramesh Sharma" required />
+              </label>
+              <label class="field">
+                <span>Role / Relation</span>
+                <input type="text" id="contact-relation" maxlength="60" placeholder="e.g., Daughter / Family Lawyer" />
+              </label>
+              <label class="field">
+                <span>Phone Number</span>
+                <input type="tel" id="contact-phone" maxlength="24" inputmode="tel" autocomplete="tel" placeholder="e.g., +91 98XXXXXXXX" required />
+              </label>
+            </div>
+            <p id="contact-error" class="error-text" role="alert" aria-live="polite" hidden></p>
+            <button type="submit" class="btn btn-primary">+ Save Trusted Contact</button>
+          </form>
+
+          <div id="trusted-contacts-list" class="stack-list"></div>
+        </section>
+
+        <footer class="card device-info-card">
+          <h3>App &amp; Native Bridge Status</h3>
+          <p id="native-status-text" class="muted-text">Checking runtime environment...</p>
+          <p id="account-status-text" class="muted-text">Preferences stored offline on this device.</p>
+          <button type="button" id="btn-open-account" class="chip-btn">Sign In / Create Account</button>
+        </footer>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav" aria-label="Primary Navigation">
+      <button type="button" class="nav-btn active" id="nav-home" data-tab="home">
+        <span class="nav-icon" data-icon="home"></span>
+        <span class="nav-label">Home</span>
+      </button>
+      <button type="button" class="nav-btn" id="nav-library" data-tab="library">
+        <span class="nav-icon" data-icon="book"></span>
+        <span class="nav-label">Rights</span>
+      </button>
+      <button type="button" class="nav-btn" id="nav-safety" data-tab="safety">
+        <span class="nav-icon" data-icon="shield"></span>
+        <span class="nav-label">Safety</span>
+      </button>
+      <button type="button" class="nav-btn" id="nav-help" data-tab="help">
+        <span class="nav-icon" data-icon="phone"></span>
+        <span class="nav-label">Help</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Guide Detail Modal -->
+  <div id="guide-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div class="modal-brand">
+          <img src="logos/silversafe-logo.svg" alt="" aria-hidden="true" class="modal-logo" />
+          <span id="modal-category-badge" class="badge badge-accent">Legal Guide</span>
+        </div>
+        <button type="button" id="btn-close-modal" class="chip-btn" aria-label="Close guide">Close</button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-title"></h2>
+        <p id="modal-law-ref" class="law-ref"></p>
+        <p id="modal-summary" class="modal-summary"></p>
+
+        <div class="modal-toolbar">
+          <button type="button" id="btn-modal-speak" class="btn btn-primary">Listen Aloud</button>
+          <button type="button" id="btn-modal-bookmark" class="btn btn-outline">Save Guide</button>
+          <button type="button" id="btn-modal-share" class="btn btn-purple">Share</button>
+        </div>
+
+        <div class="detail-section">
+          <h3>Your Key Rights</h3>
+          <ul id="modal-rights"></ul>
+        </div>
+
+        <div class="detail-section">
+          <h3>Steps You Can Take</h3>
+          <ol id="modal-steps"></ol>
+        </div>
+
+        <div class="detail-section">
+          <h3>Helpful Documents to Keep Ready</h3>
+          <div id="modal-docs" class="doc-pills"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rights & Responsibilities Modal -->
+  <div id="rights-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="rights-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div class="modal-brand">
+          <img src="logos/silversafe-logo.svg" alt="" aria-hidden="true" class="modal-logo" />
+          <span class="badge badge-accent">Rights &amp; Responsibilities</span>
+        </div>
+        <button type="button" id="btn-close-rights" class="chip-btn" aria-label="Close">Close</button>
+      </div>
+      <div class="modal-body">
+        <h2 id="rights-modal-title">Your Rights and Responsibilities</h2>
+        <p class="muted-text">Understanding both your legal protections and everyday precautions keeps you and your family safe.</p>
+
+        <div class="modal-toolbar">
+          <button type="button" id="btn-speak-rights" class="btn btn-primary">Listen Aloud</button>
+        </div>
+
+        <div class="detail-section">
+          <h3>Your Legal Rights</h3>
+          <div id="rights-list" class="stack-list"></div>
+        </div>
+
+        <div class="detail-section">
+          <h3>Your Safety Responsibilities</h3>
+          <div id="responsibilities-list" class="stack-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Awareness Quiz Modal -->
+  <div id="quiz-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="quiz-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div class="modal-brand">
+          <img src="logos/silversafe-logo.svg" alt="" aria-hidden="true" class="modal-logo" />
+          <span id="quiz-progress-pill" class="badge badge-accent">Question 1 of 6</span>
+        </div>
+        <button type="button" id="btn-close-quiz" class="chip-btn" aria-label="Close quiz">Close</button>
+      </div>
+      <div class="modal-body" id="quiz-modal-body">
+        <h2 id="quiz-modal-title">SilverSafe Awareness Quiz</h2>
+        <div class="progress-track" aria-hidden="true">
+          <div id="quiz-progress-bar" class="progress-fill" style="width: 16%"></div>
+        </div>
+        <div id="quiz-stage"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Optional Account Modal (local encrypted password storage) -->
+  <div id="account-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="account-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div class="modal-brand">
+          <img src="logos/silversafe-logo.svg" alt="" aria-hidden="true" class="modal-logo" />
+          <span class="badge badge-accent">SilverSafe Account</span>
+        </div>
+        <button type="button" id="btn-close-account" class="chip-btn" aria-label="Close account dialog">Close</button>
+      </div>
+      <div class="modal-body">
+        <h2 id="account-modal-title">Your SilverSafe Account</h2>
+        <p class="muted-text">Device-only account. Passwords are hashed with PBKDF2-SHA256 and are never stored as plain text.</p>
+
+        <div id="account-auth-panel" class="account-panel">
+          <div class="segmented-control" role="tablist" aria-label="Account mode">
+            <button type="button" id="btn-account-tab-login" class="seg-btn active" data-account-mode="login">Sign In</button>
+            <button type="button" id="btn-account-tab-register" class="seg-btn" data-account-mode="register">Create Account</button>
+          </div>
+
+          <form id="login-form" class="card contact-form account-form" novalidate>
+            <div class="form-grid">
+              <label class="field">
+                <span>Email</span>
+                <input type="email" id="login-email" maxlength="120" inputmode="email" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="e.g., meera@example.com" required />
+              </label>
+              <label class="field">
+                <span>Password</span>
+                <input type="password" id="login-password" maxlength="128" autocomplete="current-password" required />
+              </label>
+            </div>
+            <p id="login-error" class="error-text" role="alert" aria-live="polite" hidden></p>
+            <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+          </form>
+
+          <form id="register-form" class="card contact-form account-form" novalidate hidden>
+            <div class="form-grid">
+              <label class="field">
+                <span>Full Name</span>
+                <input type="text" id="register-name" maxlength="80" autocomplete="name" placeholder="e.g., Meera Nair" required />
+              </label>
+              <label class="field">
+                <span>Email</span>
+                <input type="email" id="register-email" maxlength="120" inputmode="email" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="e.g., meera@example.com" required />
+              </label>
+              <label class="field">
+                <span>Password (8+ chars, letter and number)</span>
+                <input type="password" id="register-password" minlength="8" maxlength="128" autocomplete="new-password" required />
+              </label>
+              <label class="field">
+                <span>Confirm Password</span>
+                <input type="password" id="register-confirm" minlength="8" maxlength="128" autocomplete="new-password" required />
+              </label>
+            </div>
+            <p id="register-error" class="error-text" role="alert" aria-live="polite" hidden></p>
+            <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+          </form>
+        </div>
+
+        <div id="account-session-panel" class="account-panel" hidden>
+          <p id="account-session-detail" class="muted-text"></p>
+          <button type="button" id="btn-account-signout" class="btn btn-outline btn-full">Sign Out</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/legalData.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/accounts.js"></script>
+  <script src="js/bridge.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
